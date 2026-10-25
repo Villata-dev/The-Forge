@@ -2732,3 +2732,4 @@
 - Optimizacion de arquitectura 2026-10-25-3
 - Optimizacion de arquitectura 2026-10-25-4
 - Optimizacion de arquitectura 2026-10-25-5
+- Optimizacion de arquitectura 2026-10-25-6
