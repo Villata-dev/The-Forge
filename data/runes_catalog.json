@@ -1,0 +1,5 @@
+{
+  "Ignis_Rune": {"element": "Fire", "bonus_dmg": 25},
+  "Glacies_Rune": {"element": "Frost", "slow_percent": 30},
+  "Fulmen_Rune": {"element": "Lightning", "crit_chance": 0.15}
+}
