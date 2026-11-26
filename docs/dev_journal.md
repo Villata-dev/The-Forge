@@ -3239,3 +3239,4 @@
 - Optimizacion de arquitectura 2026-11-26-14
 - Optimizacion de arquitectura 2026-11-26-15
 - Optimizacion de arquitectura 2026-11-26-16
+- Optimizacion de arquitectura 2026-11-26-17
