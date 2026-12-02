@@ -3320,3 +3320,4 @@
 - Ajuste de estabilidad y cierre v1.0 2026-12-02-1
 - Ajuste de estabilidad y cierre v1.0 2026-12-02-2
 - Ajuste de estabilidad y cierre v1.0 2026-12-02-3
+- Ajuste de estabilidad y cierre v1.0 2026-12-02-4
