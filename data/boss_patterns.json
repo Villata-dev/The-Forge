@@ -1,0 +1,6 @@
+{
+  "Ashen_Warden": {
+    "phase_1": ["cleave_sweep", "thrust_dash"],
+    "phase_2": ["meteor_slam", "shockwave_ring", "triple_combo"]
+  }
+}
