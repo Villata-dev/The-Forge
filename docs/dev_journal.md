@@ -3576,3 +3576,4 @@
 - Ajuste de estabilidad y cierre v1.0 2026-12-18-5
 - Ajuste de estabilidad y cierre v1.0 2026-12-18-6
 - Ajuste de estabilidad y cierre v1.0 2026-12-18-7
+- Ajuste de estabilidad y cierre v1.0 2026-12-18-8
